@@ -1,0 +1,74 @@
+[
+  {
+    "id": 1,
+    "name": "AquaPure Stainless Steel Bottle",
+    "brand": "AquaPure",
+    "capacity": "750ml",
+    "material": "Stainless Steel",
+    "price": 15,
+    "weight": "320g",
+    "usageDuration": "5 years",
+    "hotColdSupport": true,
+    "img": "https://picsum.photos/200?random=1"
+  },
+  {
+    "id": 2,
+    "name": "HydroMax Plastic Bottle",
+    "brand": "HydroMax",
+    "capacity": "1L",
+    "material": "BPA-Free Plastic",
+    "price": 10,
+    "weight": "180g",
+    "usageDuration": "2 years",
+    "hotColdSupport": false,
+    "img": "https://picsum.photos/200?random=2"
+  },
+  {
+    "id": 3,
+    "name": "ChillKeeper Glass Bottle",
+    "brand": "ChillKeeper",
+    "capacity": "500ml",
+    "material": "Glass",
+    "price": 12,
+    "weight": "420g",
+    "usageDuration": "4 years",
+    "hotColdSupport": true,
+    "img": "https://picsum.photos/200?random=3"
+  },
+  {
+    "id": 4,
+    "name": "ThermoFlow Insulated Steel Bottle",
+    "brand": "ThermoFlow",
+    "capacity": "1.2L",
+    "material": "Insulated Steel",
+    "price": 22,
+    "weight": "550g",
+    "usageDuration": "6 years",
+    "hotColdSupport": true,
+    "img": "https://picsum.photos/200?random=4"
+  },
+  {
+    "id": 5,
+    "name": "EcoSip Recycled Plastic Bottle",
+    "brand": "EcoSip",
+    "capacity": "650ml",
+    "material": "Recycled Plastic",
+    "price": 8,
+    "weight": "200g",
+    "usageDuration": "1.5 years",
+    "hotColdSupport": false,
+    "img": "https://picsum.photos/200?random=5"
+  },
+  {
+  "id": 6,
+  "name": "PureSip Tritan Plastic Bottle",
+  "brand": "PureSip",
+  "capacity": "900ml",
+  "material": "Tritan Plastic",
+  "price": 14,
+  "weight": "220g",
+  "usageDuration": "3 years",
+  "hotColdSupport": true,
+  "img": "https://picsum.photos/200?random=6"
+}
+]
